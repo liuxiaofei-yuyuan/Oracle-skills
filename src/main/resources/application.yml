@@ -1,0 +1,28 @@
+server:
+
+  applicationConnectors:
+
+    - type: http
+
+      port: 8080
+
+logging:
+
+  level: INFO
+
+llmUrl: "http://10.210.52.202:8001"
+
+embeddingUrl: "http://10.210.52.202:8002"
+
+milvus:
+
+  uri: "http://10.206.132.135:19530"
+
+  database: "skills"
+
+  collection: "knowledge"
+
+  username: "root"
+
+  password: "Milvus"
+
